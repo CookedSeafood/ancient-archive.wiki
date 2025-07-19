@@ -10,6 +10,8 @@ A **bat wing** is a poisonous food.
 
 ## Usage
 
+### Crafting Ingredient
+
 - ![▯](https://minecraft.wiki/images/ItemSprite_netherite-shovel.png) [Magician Staff](https://github.com/CookedSeafood/ancient-archive/wiki/Magician-Staff)
   - ![▯](https://minecraft.wiki/images/ItemSprite_stick.png) [Stick](https://minecraft.wiki/w/Stick) x 2
   - ![▯](https://minecraft.wiki/images/ItemSprite_iron-ingot.png) [Silver Ingot](https://github.com/CookedSeafood/ancient-archive/wiki/Silver-Ingot)
