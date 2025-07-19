@@ -12,6 +12,6 @@
 
 ### Crafting Ingredient
 
-- ![▯](https://github.com/CookedSeafood/ancient-archive/blob/main/image/ItemSprite_purple-gemstone.png) [Purple Gemstone](https://github.com/CookedSeafood/ancient-archive/wiki/Purple-Gemstone)
+- [![▯](https://github.com/CookedSeafood/ancient-archive/blob/main/image/ItemSprite_purple-gemstone.png) Purple Gemstone](https://github.com/CookedSeafood/ancient-archive/wiki/Purple-Gemstone)
   - ![▯](https://github.com/CookedSeafood/ancient-archive/blob/main/image/ItemSprite_red-gemstone.png) Red Gemstone
-  - ![▯](https://github.com/CookedSeafood/ancient-archive/blob/main/image/ItemSprite_blue-gemstone.png) [Blue Gemstone](https://github.com/CookedSeafood/ancient-archive/wiki/Blue-Gemstone)
+  - [![▯](https://github.com/CookedSeafood/ancient-archive/blob/main/image/ItemSprite_blue-gemstone.png) Blue Gemstone](https://github.com/CookedSeafood/ancient-archive/wiki/Blue-Gemstone)
