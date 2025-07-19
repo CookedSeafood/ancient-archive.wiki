@@ -5,7 +5,7 @@ A **silver nugget** is a metal that is used to craft various magic items.
 ### Crafting
 
 - ![▯](https://minecraft.wiki/images/ItemSprite_iron-nugget.png) Silver Nugget x 9
-  - ![▯](https://minecraft.wiki/images/ItemSprite_iron-ingot.png) [Silver Ingot](https://github.com/CookedSeafood/ancient-archive/wiki/Silver-Ingot)
+  - [![▯](https://minecraft.wiki/images/ItemSprite_iron-ingot.png) Silver Ingot](https://github.com/CookedSeafood/ancient-archive/wiki/Silver-Ingot)
 
 ### Generated Loot
 
@@ -17,5 +17,5 @@ A **silver nugget** is a metal that is used to craft various magic items.
 
 ### Crafting Ingredient
 
-- ![▯](https://minecraft.wiki/images/ItemSprite_iron-ingot.png) [Silver Ingot](https://github.com/CookedSeafood/ancient-archive/wiki/Silver-Ingot)
+- [![▯](https://minecraft.wiki/images/ItemSprite_iron-ingot.png) Silver Ingot](https://github.com/CookedSeafood/ancient-archive/wiki/Silver-Ingot)
   - ![▯](https://minecraft.wiki/images/ItemSprite_iron-nugget.png) Silver Nugget x 9
