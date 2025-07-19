@@ -6,7 +6,7 @@ A **bat wing** is a poisonous food.
 
 | Mob | Default | Looting I | Looting II | Looting III |
 | :-: | :-: | :-: | :-: | :-: |
-| Bat | 0-1 / 25% / 0.25 | 0-1 / 28% / 0.28 | 0-1 / 29% / 0.29 | 0-1 / 30% / 0.30 |
+| [![▯](https://minecraft.wiki/images/EntitySprite_bat.png) Bat](https://minecraft.wiki/w/Bat) | 0-1 / 25% / 0.25 | 0-1 / 28% / 0.28 | 0-1 / 29% / 0.29 | 0-1 / 30% / 0.30 |
 
 ## Usage
 
